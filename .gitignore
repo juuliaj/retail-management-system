@@ -1,0 +1,7 @@
+/backend/.env.local
+/backend/vendor/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.angular/
+.idea/
+.DS_Store
